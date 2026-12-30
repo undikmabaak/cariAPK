@@ -1,0 +1,16 @@
+{
+  "name": "CARI ALUMNI",
+  "short_name": "PENCARIAN ALUMNI",
+  "description": "Aplikasi Sistem Informasi ALUMNI UNDIKMA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "ICON BAAK.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
